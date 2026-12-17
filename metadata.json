@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Bill Forensic Auditor & Overcharge Buster",
+  "description": "AI-powered Indian hospital bill forensic auditing, duplicate charge detection, NPPA/CDSCO medicine price verification, overcharge calculator, and formal complaint letter generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
